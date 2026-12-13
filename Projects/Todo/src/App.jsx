@@ -8,7 +8,7 @@ function App() {
   const [Todos, SetTodos] = useState([])
 
   const addTodo = (todo) => {
-    SetTodos((prev) => [{ id: Date.now(), ...todo }, ...prev])
+    SetTodos((prev) => [...prev,{ id: Date.now(), ...todo }])
   }
 
   const updateTodo = (id, todo) => {
