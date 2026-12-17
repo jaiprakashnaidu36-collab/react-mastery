@@ -1,7 +1,6 @@
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
+import AddTodo from './components/Addto'
+import Todos from './components/Simpletodo'
 import './App.css'
 
 function App() {
@@ -9,7 +8,8 @@ function App() {
 
   return (
     <>
-      
+      <AddTodo/>
+      <Todos/>
     </>
   )
 }

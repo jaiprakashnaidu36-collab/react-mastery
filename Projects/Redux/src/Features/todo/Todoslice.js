@@ -11,7 +11,7 @@ export const Todoslice = createSlice({
         addTodo : (state , action)=>{
             const todo = {
                 id : nanoid(),
-                text : action.payload.text
+                text : action.payload
                 // payload is a object 
             }
             state.todo.push(todo)
