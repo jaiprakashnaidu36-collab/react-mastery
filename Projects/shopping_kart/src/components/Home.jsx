@@ -41,7 +41,7 @@ function Home() {
           </div>
 
           <div className="mt-4">
-            <p className="text-lg font-bold text-gray-900 mb-3">{item.price}</p>
+            <p className="text-lg font-bold text-gray-900 mb-3">${item.price}</p>
             <button 
             onClick={() => dispatch(AddToCart(item))}
             className="w-full bg-blue-600 hover:bg-blue-700 active:scale-[0.98] text-white font-medium py-2 px-4 rounded-lg transition-all cursor-pointer">
