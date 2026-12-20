@@ -22,5 +22,7 @@
 
 
 const ar = [10 , 20 , 30 , 40 ]
-console.log(ar.filter((i)=> i != 30))
-console.log(ar)
+// console.log(ar.filter((i)=> i != 30))
+// console.log(ar)
+
+console.log("hello".length)

@@ -8,6 +8,7 @@ function AddTodo() {
 
     const addTodoHandler = (e) => {
         e.preventDefault()
+        if(input.length == 0)return;
         dispatch(addTodo(input))
         setInput('')
     }
