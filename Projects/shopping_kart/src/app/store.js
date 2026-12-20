@@ -1,2 +1,5 @@
 import {configureStore} from '@reduxjs/toolkit'
-export const store = configureStore({})
+import cartReducer from '../features/cart/cart'
+export const store = configureStore({
+    reducer : cartReducer
+})
