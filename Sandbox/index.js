@@ -25,4 +25,19 @@ const ar = [10 , 20 , 30 , 40 ]
 // console.log(ar.filter((i)=> i != 30))
 // console.log(ar)
 
-console.log("hello".length)
+// console.log("hello".length)
+
+const even = [...ar]
+// const copy = ar.find((e)=>{
+//     even.push(e%3)
+// })
+
+// console.log(even)
+// console.log(ar)
+
+even[1] = even[1] * 2
+console.log(ar);
+console.log(even)
+console.log(ar);
+
+
