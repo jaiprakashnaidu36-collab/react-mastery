@@ -1,4 +1,4 @@
-import config from "../config/config";
+import config from "../config/config";  // importing the environament variables
 import {Client , Account , ID} from 'appwrite'
 
 export class AuthService{
@@ -9,7 +9,7 @@ export class AuthService{
         this.Client
             .setEndpoint(config.appwriteUrl)
             .setProject(config.appwriteProjectId);
-        this.Account = new Account()
+        this.Account = new Account(this.Client)
     }
 
     async createAccount({email,password,name}){
@@ -54,6 +54,6 @@ export class AuthService{
     }
 }
 
-const authService = new authService()
+const authService = new AuthService()
 
-export default AuthService
+export default authService
