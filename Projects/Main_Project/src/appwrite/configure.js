@@ -66,7 +66,7 @@ export class Service{
         }
     }
 
-    async getPost(slug){
+    async getDocument(slug){
         try {
             return await this.databases.getDocument(
                 config.appwriteDatabaseId,
@@ -124,5 +124,5 @@ export class Service{
 }
 
 
-const service = new service()
-export default Service
+const service = new Serviceervice()
+export default service
